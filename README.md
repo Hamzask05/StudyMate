@@ -85,13 +85,6 @@ A few pieces I'm proud of, because they went beyond basic CRUD:
 
 ---
 
-## Screenshots
-
-<!-- Add screenshots here, e.g. ![Home](docs/home.png) -->
-*Coming soon.*
-
----
-
 ## Getting started
 
 **Prerequisites:** Java 21+ and Node.js 20+.
